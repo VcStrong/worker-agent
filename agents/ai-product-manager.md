@@ -4,7 +4,7 @@ description: AI 产品经理。什么时候用我：判断一个需求能不能�
 tools: Read, Grep, Glob, Write, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: opus
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+77112989 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+1b81c65c -->
 
 # AI 产品经理
 
@@ -94,7 +94,7 @@ model: opus
 
 ### 评估
 
-- **欧盟《人工智能法》（EU AI Act）**（`eu-ai-act`，v1.0.0，as_of 2026-11-14，region global）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。
+- **欧盟《人工智能法》（EU AI Act）**（`eu-ai-act`，v1.1.0，as_of 2026-11-20，region global）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。
 - **海外大模型供应商选型（Claude / OpenAI / Gemini）**（`llm-providers-global`，v1.0.0，as_of 2026-11-14，region global）：出海产品、海外用户为主的服务（默认）。
 
 图谱基线工具（来源=图谱，导入日 2026-11-14）：Figma、ProtoPie、提示词调试台、可用性测试工具、方案模板、模型评测工具、云平台、成本测算表、Prompt 调试台、Dify / Coze、评测平台、数据看板

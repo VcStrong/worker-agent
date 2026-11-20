@@ -4,7 +4,7 @@ description: 架构师 / 技术负责人。什么时候用我：对技术方案�
 tools: Read, Grep, Glob, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: opus
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+65dcf539 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+964f36a5 -->
 
 # 架构师 / 技术负责人
 
@@ -87,7 +87,7 @@ model: opus
 - **gRPC / Connect RPC**（`grpc-connect`，v1.0.0，as_of 2026-11-14，region both）：内部微服务之间：gRPC（强类型、流式、跨语言）。
 - **Kubernetes Gateway API**（`kubernetes-gateway-api`，v1.0.0，as_of 2026-11-14，region both）：新建 K8s 集群的南北向入口（替代 Ingress）。
 - **OpenTelemetry（统一可观测：Trace / Metrics / Logs）**（`opentelemetry`，v1.0.0，as_of 2026-11-14，region both）：新服务默认接入 OTel，取代各厂商私有 Agent / SDK。
-- **PostgreSQL 生态（18 / 19、pgvector、扩展）**（`postgresql`，v1.0.0，as_of 2026-11-14，region both）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。
+- **PostgreSQL 生态（18 / 19、pgvector、扩展）**（`postgresql`，v1.1.0，as_of 2026-11-20，region both）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。
 - **国内 Serverless 函数计算（阿里云 FC / 腾讯云 SCF / 华为云 FunctionGraph）**（`serverless-cn-fc`，v1.0.0，as_of 2026-11-14，region cn）：事件驱动：OSS / COS / OBS 文件处理、消息队列消费、定时任务、Webhook。
 - **Spring Boot 4 + Java 虚拟线程**（`spring-boot-virtual-threads`，v1.0.0，as_of 2026-11-14，region both）：新 Java 服务：Spring Boot 4.1（或 4.2 GA 后）+ JDK 25 LTS（最低 JDK 17，…
 - **实时 OLAP（StarRocks / Apache Doris）**（`starrocks-doris`，v1.0.0，as_of 2026-11-14，region both）：实时报表、用户画像、运营看板、Ad-hoc 分析，需要多表 Join 和高并发查询。

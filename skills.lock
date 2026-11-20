@@ -1,7 +1,7 @@
 {
-  "tag": "skills-20261115-01",
-  "created": "2026-11-15",
-  "reason": "首版技能层 v1.0.0",
+  "tag": "skills-20261120-01",
+  "created": "2026-11-20",
+  "reason": "自动更新 2026-11-20",
   "suite_version": "1.0.0",
   "skills": {
     "a2a-protocol": {
@@ -137,10 +137,10 @@
       "sha": "79483d95"
     },
     "eu-ai-act": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "maturity": "采用",
-      "as_of": "2026-11-14",
-      "sha": "e5516814"
+      "as_of": "2026-11-20",
+      "sha": "184268a2"
     },
     "faiss-hnsw": {
       "version": "1.0.0",
@@ -425,10 +425,10 @@
       "sha": "e4813c4e"
     },
     "postgresql": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "maturity": "采用",
-      "as_of": "2026-11-14",
-      "sha": "719cd508"
+      "as_of": "2026-11-20",
+      "sha": "1e82e100"
     },
     "posthog": {
       "version": "1.0.0",
@@ -569,10 +569,10 @@
       "sha": "90db4f0b"
     },
     "vllm-sglang": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "maturity": "采用",
-      "as_of": "2026-11-14",
-      "sha": "ca945a97"
+      "as_of": "2026-11-20",
+      "sha": "14ed14cb"
     },
     "vue-nuxt": {
       "version": "1.0.0",

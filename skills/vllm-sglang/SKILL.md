@@ -1,10 +1,10 @@
 ---
 name: vllm-sglang
-description: "推理引擎（vLLM / SGLang）（成熟度 采用，as_of 2026-11-14）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。 适用角色：AI Infra / MLOps 工程师、模型与算法工程师。"
+description: "推理引擎（vLLM / SGLang）（成熟度 采用，as_of 2026-11-20）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。 适用角色：AI Infra / MLOps 工程师、模型与算法工程师。"
 ---
 <!-- generated-by: scripts/build.py；源文件 data/skills/ai-infra/vllm-sglang.md，请勿手改 -->
 
-> 成熟度：**采用**（region=cn）｜版本 1.0.0｜as_of 2026-11-14｜来源：https://docs.vllm.ai/en/stable/ https://github.com/vllm-project/vllm/releases https://docs.sglang.io/ https://github.com/sgl-project/sglang/releases
+> 成熟度：**采用**（region=cn）｜版本 1.1.0｜as_of 2026-11-20｜来源：https://docs.vllm.ai/en/stable/ https://github.com/vllm-project/vllm/releases https://docs.sglang.io/ https://github.com/sgl-project/sglang/releases
 
 # 推理引擎（vLLM / SGLang）
 
@@ -22,6 +22,7 @@ description: "推理引擎（vLLM / SGLang）（成熟度 采用，as_of 2026-11
 - 开启前缀缓存；长输入场景开分块预填充；大规模部署评估 PD 分离。
 - 量化优先 FP8（显存与精度平衡），更省用 W4A16（见 model-quantization）。
 - 部署在 Kubernetes，用就绪探针 + 预热；采集 Prometheus 指标（队列长度、KV Cache 使用率、TTFT、TPOT）。
+- vLLM v0.34.0（2026-11-16，GitHub Releases 标为 Latest）：KV cache 默认可扩展，按预热后剩余显存分配，官方建议多数配置去掉 gpu_memory_utilization；Model Runner V1 已移除，GPU 只剩 V2；Blackwell / MI355X 性能明显提升。从 0.32 / 0.33 升级时：先在预发复核显存占用和同机混部（多实例或和别的进程共卡时仍要显式限制显存），依赖 V1 行为或私有补丁的要先回归；照旧锁版本、跑 llm-eval-pipeline 回归门禁后再放量。
 
 ## 常见坑
 - 不锁版本自动升级，行为或性能回退。
@@ -38,3 +39,5 @@ description: "推理引擎（vLLM / SGLang）（成熟度 采用，as_of 2026-11
 
 ## CHANGELOG
 - 2026-11-14 v1.0.0 首版；情报员自动核实（来源见 sources）
+- 2026-11-20 v1.1.0 提案 P20261120-ai-01：官方 GitHub Releases 发布 v0.34.0，含默认行为变化（显存分配）和 V1 运行器移除，影响升级与部署配置；成熟度不变
+

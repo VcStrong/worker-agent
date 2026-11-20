@@ -1,10 +1,10 @@
 ---
 name: postgresql
-description: "PostgreSQL 生态（18 / 19、pgvector、扩展）（成熟度 采用，as_of 2026-11-14）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。 适用角色：后端工程师、架构师 / 技术负责人。"
+description: "PostgreSQL 生态（18 / 19、pgvector、扩展）（成熟度 采用，as_of 2026-11-20）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。 适用角色：后端工程师、架构师 / 技术负责人。"
 ---
 <!-- generated-by: scripts/build.py；源文件 data/skills/backend/postgresql.md，请勿手改 -->
 
-> 成熟度：**采用**（region=cn）｜版本 1.0.0｜as_of 2026-11-14｜来源：https://www.postgresql.org/support/versioning/ https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/ https://github.com/postgres/postgres/tags https://github.com/pgvector/pgvector
+> 成熟度：**采用**（region=cn）｜版本 1.1.0｜as_of 2026-11-20｜来源：https://www.postgresql.org/support/versioning/ https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/ https://github.com/postgres/postgres/tags https://github.com/pgvector/pgvector
 
 # PostgreSQL 生态（18 / 19、pgvector、扩展）
 
@@ -22,6 +22,7 @@ description: "PostgreSQL 生态（18 / 19、pgvector、扩展）（成熟度 采
 - 18 起有异步 I/O（AIO），升级后复核 `io_method` 等参数与 I/O 指标。
 - 向量：pgvector 用 HNSW 索引，按召回率 / 延迟调 `ef_search`；数据量过亿再评估专用向量库。
 - 备份：基础备份 + WAL 归档（pgBackRest 或云托管 PITR），定期演练恢复。
+- PG19（2026-11-19 GA）要点：REPACK（可加 CONCURRENTLY）替代 VACUUM FULL / CLUSTER，旧命令保留兼容；pg_plan_advice 扩展稳定执行计划；建第一个逻辑复制槽时自动把有效 WAL 级别提到 logical，不用重启；WAIT FOR LSN 实现备库「读己之写」；autovacuum 可用并行 worker 清理索引（autovacuum_max_parallel_workers）。升级前注意：JIT 默认关闭（依赖 JIT 的分析查询要复测或显式开启），RADIUS 认证已移除（用 RADIUS 的要先迁走）。新项目仍用 18，19 等 .1 / .2 补丁、扩展（pgvector、PostGIS）和目标云托管版跟上后再上生产。
 
 ## 常见坑
 - 长事务阻止 VACUUM，表膨胀、事务 ID 回卷风险；监控 `xact_age` 与死元组。
@@ -38,3 +39,5 @@ description: "PostgreSQL 生态（18 / 19、pgvector、扩展）（成熟度 采
 
 ## CHANGELOG
 - 2026-11-14 v1.0.0 首版；情报员自动核实（来源见 sources）
+- 2026-11-20 v1.1.0 提案 P20261120-be-01：官方公告 PostgreSQL 19 于 2026-11-19 GA，补充 19 的新能力和不兼容变更；成熟度不变，推荐结论（新项目先用 18）不变
+

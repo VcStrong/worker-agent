@@ -4,7 +4,7 @@ description: AI 评测与安全合规专家。什么时候用我：对 AI 功能
 tools: Read, Grep, Glob, Write, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+4e97a43c -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+bb24e0dd -->
 
 # AI 评测与安全合规专家
 
@@ -84,7 +84,7 @@ model: sonnet
 
 ### 评估
 
-- **欧盟《人工智能法》（EU AI Act）**（`eu-ai-act`，v1.0.0，as_of 2026-11-14，region global）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。
+- **欧盟《人工智能法》（EU AI Act）**（`eu-ai-act`，v1.1.0，as_of 2026-11-20，region global）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。
 
 图谱基线工具（来源=图谱，导入日 2026-11-14）：评测平台、LangSmith、Ragas、标注平台、Jupyter、红队评测集、内容审核平台、Burp Suite、备案申报系统、合同管理系统、合规知识库、备案平台
 

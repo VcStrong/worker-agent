@@ -4,7 +4,7 @@ description: AI Infra / MLOps 工程师。什么时候用我：让模型跑得�
 tools: Read, Grep, Glob, Edit, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+26b74544 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+639bf059 -->
 
 # AI Infra / MLOps 工程师
 
@@ -80,7 +80,7 @@ model: sonnet
 - **模型量化部署**（`model-quantization`，v1.0.0，as_of 2026-11-14，region both）：自部署模型显存不够、想用更少 GPU 承载同样流量、或降低时延。
 - **参数高效微调（LoRA / QLoRA）**（`peft-lora`，v1.0.0，as_of 2026-11-14，region both）：领域风格 / 格式 / 术语适配、分类抽取等固定任务，且 Prompt + RAG 已到瓶颈。
 - **Prompt 缓存（上下文缓存）**（`prompt-caching`，v1.0.0，as_of 2026-11-14，region both）：长系统提示词、工具定义、知识文档、多轮对话、Agent 循环等「前缀反复出现」的场景。
-- **推理引擎（vLLM / SGLang）**（`vllm-sglang`，v1.0.0，as_of 2026-11-14，region both）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。
+- **推理引擎（vLLM / SGLang）**（`vllm-sglang`，v1.1.0，as_of 2026-11-20，region both）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。
 
 ### 评估
 

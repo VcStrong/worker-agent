@@ -1,10 +1,10 @@
 ---
 name: eu-ai-act
-description: "欧盟《人工智能法》（EU AI Act）（成熟度 评估，as_of 2026-11-14）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。 适用角色：AI 评测与安全合规专家、AI 产品经理。"
+description: "欧盟《人工智能法》（EU AI Act）（成熟度 评估，as_of 2026-11-20）：产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。 适用角色：AI 评测与安全合规专家、AI 产品经理。"
 ---
 <!-- generated-by: scripts/build.py；源文件 data/skills/ai-eval/eu-ai-act.md，请勿手改 -->
 
-> 成熟度：**评估**（region=cn）｜版本 1.0.0｜as_of 2026-11-14｜来源：https://eur-lex.europa.eu/eli/reg/2024/1689/oj https://eur-lex.europa.eu/eli/reg/2026/1744/oj https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+> 成熟度：**评估**（region=cn）｜版本 1.1.0｜as_of 2026-11-20｜来源：https://eur-lex.europa.eu/eli/reg/2024/1689/oj https://eur-lex.europa.eu/eli/reg/2026/1744/oj https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 
 # 欧盟《人工智能法》（EU AI Act）
 
@@ -19,6 +19,7 @@ description: "欧盟《人工智能法》（EU AI Act）（成熟度 评估，as
 - 2026-12：新增第 9 项禁止（生成未经同意的性内容与儿童性虐待材料的 AI 系统）适用。
 - 2027-12-02：附件 III 高风险用途（生物识别、教育、就业、关键基础设施等）规则适用（原为 2026-08）。
 - 2028-08-02：嵌入受监管产品的高风险 AI（附件 I）规则适用。
+- 第 50 条透明度义务自 2026-08-02 起适用（欧委会 FAQ）。宽限只有一项：2026-08-02 前已上市的 AI 系统，仅第 50(2) 条「AI 生成内容机器可读标注与可检测」义务可延到 2026-12-02 才需合规；告知用户正在与 AI 交互等其他第 50 条义务不延期。2026-08-02 之前生成的内容不需要追溯标注。面向欧盟的存量生成功能，最迟 2026-12-02 前上线机器可读标注（水印 / 元数据），可参考欧委会 2026-07 发布的第 50 条指南和 AI 生成内容透明度行为准则。
 
 ## 什么时候用
 - 产品在欧盟上线、面向欧盟用户，或输出结果在欧盟使用。
@@ -44,3 +45,5 @@ description: "欧盟《人工智能法》（EU AI Act）（成熟度 评估，as
 
 ## CHANGELOG
 - 2026-11-14 v1.0.0 首版；情报员自动核实（来源见 sources）
+- 2026-11-20 v1.1.0 提案 P20261120-ai-03：补上次 unverified.md 里留下的细节——欧委会官方 FAQ 写明第 50 条 2026-08-02 适用、第 50(2) 条对存量系统宽限到 2026-12-02；离截止只剩 12 天，出海产品需要马上核对
+

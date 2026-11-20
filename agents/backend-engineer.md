@@ -4,7 +4,7 @@ description: 后端工程师。什么时候用我：服务端、数据库与数�
 tools: Read, Grep, Glob, Edit, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+416fa274 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+34075b04 -->
 
 # 后端工程师
 
@@ -92,7 +92,7 @@ model: sonnet
 - **Kubernetes Gateway API**（`kubernetes-gateway-api`，v1.0.0，as_of 2026-11-14，region both）：新建 K8s 集群的南北向入口（替代 Ingress）。
 - **OpenTelemetry（统一可观测：Trace / Metrics / Logs）**（`opentelemetry`，v1.0.0，as_of 2026-11-14，region both）：新服务默认接入 OTel，取代各厂商私有 Agent / SDK。
 - **契约测试（Pact）**（`pact-contract-testing`，v1.0.0，as_of 2026-11-14，region both）：前后端分离、微服务之间、App 与服务端之间，接口经常变、联调成本高。
-- **PostgreSQL 生态（18 / 19、pgvector、扩展）**（`postgresql`，v1.0.0，as_of 2026-11-14，region both）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。
+- **PostgreSQL 生态（18 / 19、pgvector、扩展）**（`postgresql`，v1.1.0，as_of 2026-11-20，region both）：新业务 OLTP、需要复杂查询 / JSONB / 地理信息 / 全文检索时，优先 PG。
 - **密钥泄露扫描（Gitleaks / TruffleHog / 平台内置扫描）**（`secret-scanning`，v1.0.0，as_of 2026-11-14，region both）：所有代码仓库：提交前（pre-commit）、CI（合并请求）、定期全历史扫描。
 - **国内 Serverless 函数计算（阿里云 FC / 腾讯云 SCF / 华为云 FunctionGraph）**（`serverless-cn-fc`，v1.0.0，as_of 2026-11-14，region cn）：事件驱动：OSS / COS / OBS 文件处理、消息队列消费、定时任务、Webhook。
 - **Spring Boot 4 + Java 虚拟线程**（`spring-boot-virtual-threads`，v1.0.0，as_of 2026-11-14，region both）：新 Java 服务：Spring Boot 4.1（或 4.2 GA 后）+ JDK 25 LTS（最低 JDK 17，…

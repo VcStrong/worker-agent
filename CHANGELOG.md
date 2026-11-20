@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 技能自动更新 2026-11-20（skills-20261120-01）
+
+- 版本更新 postgresql：PostgreSQL 19 正式发布：补 19 的要点和升级注意（P20261120-be-01）来源：https://www.postgresql.org/about/news/postgresql-19-released-3449/ https://www.postgresql.org/docs/19/release-19.html
+- 版本更新 vllm-sglang：vLLM v0.34.0：KV cache 默认按剩余显存扩展、移除 Model Runner V1（P20261120-ai-01）来源：https://github.com/vllm-project/vllm/releases
+- 元数据更新 eu-ai-act：EU AI Act 第 50 条：确切适用日和 2026-12-02 宽限期（P20261120-ai-03）来源：https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations
+- 摘要：`proposals/summaries/2026-11-20.md`；回滚：`python3 scripts/rollback.py --to skills-20261115-01`
+
 ## 未发布：技能定期自动学习、自动更新（2026-11-19）
 
 - 新增 `scripts/auto_refresh.py`：`config/run.yaml` 的 `skills_refresh_mode: auto`（默认）下每 7 天无人值守地用 `claude -p` 跑技术情报员（全部角色），核实后自动应用，写摘要 `proposals/summaries/<日期>.md` 并追加到 CHANGELOG，附一键回滚命令；`--install-schedule` 可装 launchd / crontab；`auto_sync_projects` 自动 install --update 本套件装过的项目。

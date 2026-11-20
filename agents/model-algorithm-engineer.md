@@ -4,7 +4,7 @@ description: 模型与算法工程师。什么时候用我：对模型效果负�
 tools: Read, Grep, Glob, Edit, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+89bbc0df -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+f7ffced1 -->
 
 # 模型与算法工程师
 
@@ -86,7 +86,7 @@ model: sonnet
 - **多模态大模型（视觉理解 / 全模态）**（`multimodal-models`，v1.0.0，as_of 2026-11-14，region both）：票据 / 截图 / 表单 / 商品图理解与抽取、内容审核辅助、UI 截图分析。
 - **参数高效微调（LoRA / QLoRA）**（`peft-lora`，v1.0.0，as_of 2026-11-14，region both）：领域风格 / 格式 / 术语适配、分类抽取等固定任务，且 Prompt + RAG 已到瓶颈。
 - **语音识别与合成（ASR / TTS）**（`speech-asr-tts`，v1.0.0，as_of 2026-11-14，region both）：语音输入、会议转写、客服质检、字幕生成（ASR）。
-- **推理引擎（vLLM / SGLang）**（`vllm-sglang`，v1.0.0，as_of 2026-11-14，region both）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。
+- **推理引擎（vLLM / SGLang）**（`vllm-sglang`，v1.1.0，as_of 2026-11-20，region both）：自部署开源 / 微调模型（数据不出域、成本、定制化需求）。
 
 ### 评估
 

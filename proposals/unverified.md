@@ -73,3 +73,11 @@
   - 查过：eur-lex.europa.eu/eli/reg/2026/1744/oj（自动抓取返回空页）、efta.int EEA-Lex（只有元数据）、digital-strategy.ec.europa.eu（写的是「2026 年 8 月」）
   - 原因：按欧委会官方页写成「2026-08」；律所提到的「机器可读标注推迟到 2026-12-02」没有官方原文佐证，所以没写进去。
 
+## 定期侦察（tech-scout，2026-11-20）
+
+- MCP 规范改为固定半年发版（官方博客 2026-11-11，https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/）
+  - 适用专家：ai-app-engineer、ai-infra-mlops（mcp）
+  - 原因：原文两次抓取都断连，只有搜索摘要，没有亲自读到原文；提案 P20261120-ai-06 标「待核实」。
+- vLLM v0.33.0 是否 GA：Releases 页面上 v0.33.0 的链接指向 v0.33.0rc3，状态没有确认（v0.34.0 已核实）。
+- 上一条「EU AI Act 第 50 条机器可读标注推迟到 2026-12-02」已由欧委会 FAQ 证实（仅限 2026-08-02 前上市的系统，仅第 50(2) 条），见提案 P20261120-ai-03。
+
