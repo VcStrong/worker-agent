@@ -340,7 +340,7 @@
       "as_of": "2026-11-14",
       "sha": "b37117d0"
     },
-    "mcp": {
+    "mcp-protocol": {
       "version": "1.0.0",
       "maturity": "采用",
       "as_of": "2026-11-14",

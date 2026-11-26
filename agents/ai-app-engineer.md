@@ -4,7 +4,7 @@ description: AI 应用 / Agent 工程师。什么时候用我：把大模型能�
 tools: Read, Grep, Glob, Edit, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+3ad13418 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+a4ca9927 -->
 
 # AI 应用 / Agent 工程师
 
@@ -90,7 +90,7 @@ model: sonnet
 - **LLM 评测（离线评测集 + 线上回放）**（`llm-eval-pipeline`，v1.0.0，as_of 2026-11-14，region both）：改 Prompt、换模型 / 供应商、改检索、升级推理引擎或量化之前（回归门禁）。
 - **模型网关与路由**（`llm-gateway-routing`，v1.0.0，as_of 2026-11-14，region both）：接入两家以上模型供应商、自部署模型与 API 混用。
 - **国内大模型供应商选型（通义千问 / DeepSeek / 豆包 / 文心）**（`llm-providers-cn`，v1.0.0，as_of 2026-11-14，region cn）：国内 App / 小程序 / Web 的面向公众 AI 功能（默认）。
-- **MCP（Model Context Protocol）**（`mcp`，v1.0.0，as_of 2026-11-14，region both）：把内部系统（工单、知识库、数据库、业务 API）以工具 / 资源形式开放给多个 AI 客户端复用。
+- **MCP（Model Context Protocol）**（`mcp-protocol`，v1.0.0，as_of 2026-11-14，region both）：把内部系统（工单、知识库、数据库、业务 API）以工具 / 资源形式开放给多个 AI 客户端复用。
 - **多模态大模型（视觉理解 / 全模态）**（`multimodal-models`，v1.0.0，as_of 2026-11-14，region both）：票据 / 截图 / 表单 / 商品图理解与抽取、内容审核辅助、UI 截图分析。
 - **OWASP Top 10 for LLM Applications**（`owasp-llm-top10`，v1.0.0，as_of 2026-11-14，region both）：AI 功能技术方案评审、上线前安全评估、红队测试用例设计。
 - **Prompt 缓存（上下文缓存）**（`prompt-caching`，v1.0.0，as_of 2026-11-14，region both）：长系统提示词、工具定义、知识文档、多轮对话、Agent 循环等「前缀反复出现」的场景。

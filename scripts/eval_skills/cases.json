@@ -41,7 +41,7 @@
     {"id": "AP-2", "role": "ai-product-manager", "scenario": "AI 功能指标与成本", "expect_adopt": ["ai-feature-metrics", "llm-cost-estimation"]},
     {"id": "AP-3", "role": "ai-product-manager", "scenario": "region=global 时大模型默认海外", "region": "global", "expect_adopt": ["llm-providers-global"]},
     {"id": "AP-4", "role": "ai-product-manager", "scenario": "AI 机会评估必须有结论", "agent_contains": ["AI 机会评估", "不用 AI 能不能做好"]},
-    {"id": "AA-1", "role": "ai-app-engineer", "scenario": "给 Agent 接工具", "expect_adopt": ["mcp", "structured-outputs"]},
+    {"id": "AA-1", "role": "ai-app-engineer", "scenario": "给 Agent 接工具", "expect_adopt": ["mcp-protocol", "structured-outputs"]},
     {"id": "AA-2", "role": "ai-app-engineer", "scenario": "RAG 检索与成本", "expect_adopt": ["hybrid-retrieval-rerank", "prompt-caching"]},
     {"id": "AA-3", "role": "ai-app-engineer", "scenario": "多 Agent 编排还用 AutoGen 吗", "expect_paused": "autogen", "expect_alt": ["langgraph"]},
     {"id": "AA-4", "role": "ai-app-engineer", "scenario": "抓回内容防注入", "agent_contains": ["Prompt 注入"]},

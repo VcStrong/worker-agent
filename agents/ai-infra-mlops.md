@@ -4,7 +4,7 @@ description: AI Infra / MLOps 工程师。什么时候用我：让模型跑得�
 tools: Read, Grep, Glob, Edit, Write, Bash, WebFetch, mcp__kb__kb_search, mcp__kb__kb_read, mcp__kb__kb_iteration, mcp__kb__kb_repo_read, mcp__kb__kb_base
 model: sonnet
 ---
-<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+639bf059 -->
+<!-- 由 scripts/build.py 生成，请勿手改：改 data/experts.json、data/merge_map.json、data/skills/ 或 local/ 后重新 build。版本 1.0.0+3fd3d331 -->
 
 # AI Infra / MLOps 工程师
 
@@ -75,7 +75,7 @@ model: sonnet
 - **推理成本与用量监控**（`llm-cost-monitoring`，v1.0.0，as_of 2026-11-14，region both）：任何上线的大模型功能（API 或自部署）。
 - **模型网关与路由**（`llm-gateway-routing`，v1.0.0，as_of 2026-11-14，region both）：接入两家以上模型供应商、自部署模型与 API 混用。
 - **国内大模型供应商选型（通义千问 / DeepSeek / 豆包 / 文心）**（`llm-providers-cn`，v1.0.0，as_of 2026-11-14，region cn）：国内 App / 小程序 / Web 的面向公众 AI 功能（默认）。
-- **MCP（Model Context Protocol）**（`mcp`，v1.0.0，as_of 2026-11-14，region both）：把内部系统（工单、知识库、数据库、业务 API）以工具 / 资源形式开放给多个 AI 客户端复用。
+- **MCP（Model Context Protocol）**（`mcp-protocol`，v1.0.0，as_of 2026-11-14，region both）：把内部系统（工单、知识库、数据库、业务 API）以工具 / 资源形式开放给多个 AI 客户端复用。
 - **MLflow（实验与模型管理）**（`mlflow`，v1.0.0，as_of 2026-11-14，region both）：训练 / 微调实验记录与对比、模型版本管理与上线审批。
 - **模型量化部署**（`model-quantization`，v1.0.0，as_of 2026-11-14，region both）：自部署模型显存不够、想用更少 GPU 承载同样流量、或降低时延。
 - **参数高效微调（LoRA / QLoRA）**（`peft-lora`，v1.0.0，as_of 2026-11-14，region both）：领域风格 / 格式 / 术语适配、分类抽取等固定任务，且 Prompt + RAG 已到瓶颈。

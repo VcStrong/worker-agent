@@ -1,19 +1,10 @@
 ---
-id: mcp
-name: MCP（Model Context Protocol）
-aliases: [Model Context Protocol, MCP Server, MCP 协议, MCP Apps]
-roles: [ai-app-engineer, ai-infra-mlops]
-maturity: 采用
-as_of: 2026-11-14
-version: 1.0.0
-sources:
-  - https://modelcontextprotocol.io/specification/2026-07-28
-  - https://github.com/modelcontextprotocol/modelcontextprotocol/releases
-region: both
-replaces: []
-replaced_by: []
-from_graph: true
+name: mcp-protocol
+description: "MCP（Model Context Protocol）（成熟度 采用，as_of 2026-11-14）：把内部系统（工单、知识库、数据库、业务 API）以工具 / 资源形式开放给多个 AI 客户端复用。 适用角色：AI 应用 / Agent 工程师、AI Infra / MLOps 工程师。"
 ---
+<!-- generated-by: scripts/build.py；源文件 data/skills/ai-app/mcp-protocol.md，请勿手改 -->
+
+> 成熟度：**采用**（region=cn）｜版本 1.0.0｜as_of 2026-11-14｜来源：https://modelcontextprotocol.io/specification/2026-07-28 https://github.com/modelcontextprotocol/modelcontextprotocol/releases
 
 # MCP（Model Context Protocol）
 

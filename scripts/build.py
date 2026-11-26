@@ -28,6 +28,13 @@ KB_READ = ["kb_search", "kb_read", "kb_iteration", "kb_repo_read", "kb_base"]
 KB_WRITE_ORCH = ["kb_log", "kb_ask", "kb_wait_answer", "kb_write_doc"]
 CONTEXT7_TOOLS = ["resolve-library-id", "get-library-docs", "query-docs"]
 GENERATED_MARK = "generated-by: scripts/build.py"
+# Claude Code 自带斜杠命令：同名技能会把命令盖掉（曾经 mcp 技能让 /mcp 无法重连 MCP）
+RESERVED_SLASH = {
+    "add-dir", "agents", "bug", "clear", "compact", "config", "context", "cost", "doctor",
+    "exit", "export", "fast", "feedback", "help", "hooks", "ide", "init", "login", "logout",
+    "mcp", "memory", "model", "permissions", "plugin", "plugins", "resume", "review", "rewind",
+    "skills", "status", "statusline", "theme", "upgrade", "usage", "vim",
+}
 STAGE_NAMES = {}
 KB_HOST_MARK = common.KB_HOST_MARK
 KB_ARTIFACT_DIR_DEFAULT = "其他资料/角色产物"   # kb_scenes.json 读不到「产物目录」时的兜底（validate.py 会报错）
@@ -380,6 +387,10 @@ class Builder:
                 removed.append(path)
         # 技能包 → SKILL.md（手写的 skill 不带生成标记，不会被清理）
         exp_skills = set()
+        clash = sorted(s["id"] for s in self.skills.values() if s["id"] in RESERVED_SLASH)
+        if clash:
+            raise SystemExit("❌ 技能 id 与 Claude Code 自带命令重名，会盖掉 /%s：%s（请改 id）"
+                             % (clash[0], "、".join(clash)))
         for s in self.skills.values():
             d = os.path.join(out_skills, s["id"])
             exp_skills.add(s["id"])
